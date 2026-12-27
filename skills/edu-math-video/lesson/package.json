@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": { "test": "node --test test/*.test.mjs" },
   "dependencies": {
-    "playwright": "1.48.2",
+    "playwright": "1.55.1",
     "katex": "0.16.9",
     "lxgw-wenkai-webfont": "1.7.0",
     "@fontsource/noto-serif-sc": "5.1.0",
